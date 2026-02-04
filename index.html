@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Neon Farm Test</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { margin:0; background:#0a0015; color:#00ffea; font-family:sans-serif; }
+    h1 { text-align:center; margin-top:40vh; font-size:3em; text-shadow:0 0 20px #00ffea; }
+  </style>
+</head>
+<body>
+  <h1>Neon Farm<br>Загрузка...</h1>
+
+  <script>
+    // Показываем данные от Telegram
+    window.Telegram.WebApp.ready();
+    document.body.innerHTML += "<p style='text-align:center'>User: " + 
+      (window.Telegram.WebApp.initDataUnsafe.user?.username || "гость") + "</p>";
+  </script>
+</body>
+</html>
